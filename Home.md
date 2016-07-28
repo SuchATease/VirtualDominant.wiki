@@ -1,6 +1,6 @@
 Welcome to the VirtualDomina wiki!
 
-Here you'll be able to find out all you need to know about how to create modules for the Virtual Domina, as well as how to work it!
+Here you'll be able to find out all you need to know about how to create modules for the Virtual Dominant, as well as how to work it!
 
 # How do I download this program?
 At the top of the [GitHub](https://github.com/SuchATease/VirtualDomina) page, click on the green "Clone or download" button on the top right, and then at the bottom of the pane that's just appeared, click "Download ZIP". Unzip this program into a folder on your computer.
@@ -8,7 +8,7 @@ At the top of the [GitHub](https://github.com/SuchATease/VirtualDomina) page, cl
 Find more detailed instructions [here](https://github.com/SuchATease/VirtualDomina/wiki/download).
 
 # How do I run this program?
-If you have python 3.X installed, just double click on "VirtualDomina.py" in the folder you extracted this GIT to.
+If you have python 3.X installed, just double click on "VirtualDominant.py" in the folder you extracted this GIT to.
 
 If you don't have Python installed, download it [here](http://python.org/download). Make sure to choose python 3.X.
 
